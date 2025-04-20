@@ -6,7 +6,7 @@ part of 'save_state_notifier.dart';
 // RiverpodGenerator
 // **************************************************************************
 
-String _$saveStateNotifierHash() => r'b75684c62cb3fc9e3a03bfd593469e359e742db9';
+String _$saveStateNotifierHash() => r'25b3d0bd30b8c2f40e279b5abac69c72a7932935';
 
 /// See also [SaveStateNotifier].
 @ProviderFor(SaveStateNotifier)
